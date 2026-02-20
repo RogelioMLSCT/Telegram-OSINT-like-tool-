@@ -3,4 +3,22 @@ bin
 include
 lib
 lib64
+pyvenv.cfg
 .env
+
+# python cache
+__pycache__
+*.pyc
+*.pyo
+
+# telegram sessions
+*.session
+
+# vscode settings
+.vscode
+
+# code output
+output
+
+# logs
+logs
