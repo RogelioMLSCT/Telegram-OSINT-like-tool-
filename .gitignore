@@ -1,0 +1,6 @@
+# enviroment files
+bin
+include
+lib
+lib64
+.env
